@@ -1,0 +1,10 @@
+package com.gateway.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.gateway.model.UserDevice;
+import com.gateway.model.UserDeviceKey;
+
+public interface UserDeviceRepository extends JpaRepository<UserDevice, UserDeviceKey> {
+}
+

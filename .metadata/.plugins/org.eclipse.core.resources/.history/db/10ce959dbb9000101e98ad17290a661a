@@ -1,0 +1,30 @@
+package com.mqttweb.controller;
+
+import com.mqttweb.model.Device;
+import com.mqttweb.service.DeviceService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/devices")
+public class DeviceConfigurationController {
+
+    @Autowired
+    private DeviceService deviceService;
+
+    @PostMapping
+    public Device createDevice(@RequestBody Device device) {
+        return deviceService.save(device);
+    }
+
+    @PutMapping("/{id}")
+    public Device updateDevice(@PathVariable Long id, @RequestBody Device device) {
+        device.setId(id);
+        return deviceService.save(device);
+    }
+
+//    @DeleteMapping("/{id}")
+//    public void deleteDevice(@PathVariable Long id) {
+//        deviceService.deleteById(id);
+//    }
+}

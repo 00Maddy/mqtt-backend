@@ -1,0 +1,35 @@
+package com.mqttweb.service;
+
+import com.mqttweb.model.Atmevent;
+import com.mqttweb.model.Device;
+import com.mqttweb.repository.AtmeventRepository;
+import com.mqttweb.repository.DeviceRepository;
+import com.mqttweb.service.DashboardService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.List;
+
+@Service
+public class DashboardServiceImpl implements DashboardService {
+
+    @Autowired
+    private AtmeventRepository atmeventRepository;
+
+    @Autowired
+    private DeviceRepository deviceRepository;
+
+    @Override
+    public List<Atmevent> getDailyDataForDevice(Long deviceId, LocalDate date) {
+        LocalDateTime startDateTime = date.atStartOfDay();
+        LocalDateTime endDateTime = date.plusDays(1).atStartOfDay();
+        return atmeventRepository.findByDeviceIdAndRecordedAtBetweenOrderByRecordedAtAsc(deviceId, startDateTime, endDateTime);
+    }
+
+    @Override
+    public List<Device> getDevicesForUser(Long userId) {
+        return deviceRepository.findByUserId(userId);
+    }
+}

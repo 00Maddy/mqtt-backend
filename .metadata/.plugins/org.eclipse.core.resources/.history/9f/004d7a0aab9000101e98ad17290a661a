@@ -1,0 +1,10 @@
+package com.liv.mqtt.domain.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.liv.mqtt.domain.entity.UserDevice;
+import com.liv.mqtt.domain.entity.UserDeviceKey;
+
+public interface UserDeviceRepository extends JpaRepository<UserDevice, UserDeviceKey> {
+}
+

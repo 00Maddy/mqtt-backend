@@ -1,0 +1,8 @@
+package com.gateway.repository;
+
+import com.gateway.model.DeviceThresholds;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface DeviceThresholdsRepository extends JpaRepository<DeviceThresholds, Long> {
+    DeviceThresholds findByDeviceId(Long deviceId);
+}

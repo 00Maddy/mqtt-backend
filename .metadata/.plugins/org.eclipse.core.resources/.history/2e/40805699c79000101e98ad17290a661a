@@ -1,0 +1,5 @@
+package com.liv.mqtt.web.controller;
+
+public class AuthController {
+
+}

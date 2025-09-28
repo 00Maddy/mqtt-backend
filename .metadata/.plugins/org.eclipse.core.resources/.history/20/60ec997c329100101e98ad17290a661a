@@ -1,0 +1,38 @@
+package com.liv.mqtt.web.jwt;
+
+import org.springframework.web.filter.OncePerRequestFilter;
+
+public class JwtAuthenticationFilter extends OncePerRequestFilter {
+
+//    private final JwtUtils jwtUtils;
+//
+//    public JwtAuthenticationFilter(JwtUtils jwtUtils) {
+//        this.jwtUtils = jwtUtils;
+//    }
+//
+//    @Override
+//    protected void doFilterInternal(HttpServletRequest request,
+//                                    HttpServletResponse response,
+//                                    FilterChain filterChain)
+//            throws ServletException, IOException {
+//
+//        String authHeader = request.getHeader("Authorization");
+//
+//        if (authHeader != null && authHeader.startsWith("Bearer ")) {
+//            String token = authHeader.substring(7);
+//
+//            if (jwtUtils.validateToken(token)) {
+//                Claims claims = jwtUtils.getClaims(token);
+//                String username = claims.getSubject();
+//
+//                UsernamePasswordAuthenticationToken authentication =
+//                        new UsernamePasswordAuthenticationToken(username, null, null);
+//                authentication.setDetails(new WebAuthenticationDetailsSource().buildDetails(request));
+//
+//                SecurityContextHolder.getContext().setAuthentication(authentication);
+//            }
+//        }
+//
+//        filterChain.doFilter(request, response);
+//    }
+}

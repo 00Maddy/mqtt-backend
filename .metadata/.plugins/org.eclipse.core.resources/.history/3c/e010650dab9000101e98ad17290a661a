@@ -1,0 +1,9 @@
+package com.liv.mqtt.domain.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.liv.mqtt.domain.entity.DeviceThresholds;
+
+public interface DeviceThresholdsRepository extends JpaRepository<DeviceThresholds, Long> {
+    DeviceThresholds findByDeviceId(Long deviceId);
+}

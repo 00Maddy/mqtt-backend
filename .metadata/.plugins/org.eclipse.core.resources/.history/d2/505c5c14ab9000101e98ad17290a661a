@@ -1,0 +1,9 @@
+package com.liv.mqtt.domain.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.liv.mqtt.domain.entity.Alert;
+
+public interface AlertRepository extends JpaRepository<Alert, Long> {
+}
+

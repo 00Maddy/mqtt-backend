@@ -1,0 +1,12 @@
+package com.mqttweb.service;
+
+import com.mqttweb.model.Atmevent;
+import com.mqttweb.model.Device;
+
+import java.time.LocalDate;
+import java.util.List;
+
+public interface DashboardService {
+    List<Atmevent> getDailyDataForDevice(Long deviceId, LocalDate date);
+    List<Device> getDevicesForUser(Long userId);
+}

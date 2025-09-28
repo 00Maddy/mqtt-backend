@@ -1,0 +1,16 @@
+INDEX VERSION 1.134+E:\Yoke\Workspace1\.metadata\.plugins\org.eclipse.jdt.core
+2136410978.index
+1865797976.index
+897630471.index
+3311276725.index
+2242153238.index
+1471108929.index
+3563285244.index
+2146377493.index
+4248505916.index
+3296867738.index
+532750728.index
+3212730470.index
+2634266262.index
+609366241.index
+687088062.index

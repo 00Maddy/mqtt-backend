@@ -1,0 +1,5 @@
+package com.liv.mqtt.domain.entity;
+
+public class AtmEvent {
+
+}

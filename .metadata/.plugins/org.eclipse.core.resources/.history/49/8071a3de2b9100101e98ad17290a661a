@@ -1,0 +1,5 @@
+package com.liv.mqtt.common.security;
+
+public class JwtAuthenticationFilter {
+
+}

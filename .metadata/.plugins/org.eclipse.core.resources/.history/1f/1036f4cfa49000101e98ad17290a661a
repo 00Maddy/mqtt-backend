@@ -1,0 +1,17 @@
+package com.gateway.service;
+
+import com.gateway.model.DeviceThresholds;
+import com.gateway.repository.DeviceThresholdsRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+@Service
+public class DeviceThresholdsService {
+
+    @Autowired
+    private DeviceThresholdsRepository repository;
+
+    public DeviceThresholds getThresholdsByDeviceId(Long deviceId) {
+        return repository.findByDeviceId(deviceId);
+    }
+}

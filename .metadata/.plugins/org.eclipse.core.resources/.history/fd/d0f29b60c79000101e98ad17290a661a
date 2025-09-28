@@ -1,0 +1,5 @@
+package com.liv.mqtt.web.jwt;
+
+public class JwtAuthFilter {
+
+}

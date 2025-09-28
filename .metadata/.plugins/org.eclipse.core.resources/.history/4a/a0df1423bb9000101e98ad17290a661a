@@ -1,0 +1,27 @@
+package com.mqttweb.service;
+
+import com.mqttweb.model.Device;
+import com.mqttweb.repository.DeviceRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Service
+public class DeviceService {
+
+    @Autowired
+    private DeviceRepository deviceRepository;
+
+    public List<Device> findByUserId(Long userId) {
+        return deviceRepository.findByUserId(userId);
+    }
+
+    public Device save(Device device) {
+        return deviceRepository.save(device);
+    }
+    
+	public void deleteById(Long deviceId) {
+		deviceRepository.deleteById(deviceId);
+	}
+}
